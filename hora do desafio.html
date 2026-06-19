@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Aventura Sombria</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #1a1a2e, #16213e);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 500px;
+    }
+
+    h1 {
+      font-size: 42px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      opacity: 0.8;
+      margin-bottom: 30px;
+    }
+
+    button {
+      padding: 12px 24px;
+      font-size: 18px;
+      background-color: #e94560;
+      border: none;
+      color: white;
+      cursor: pointer;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #ff2e63;
+      transform: scale(1.05);
+    }
+
+    .game {
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- TELA INICIAL -->
+  <div class="container" id="startScreen">
+    <h1>🌑 Aventura Sombria</h1>
+    <p>Uma jornada começa onde a luz desaparece...</p>
+    <button onclick="iniciarJogo()">Iniciar Aventura</button>
+  </div>
+
+  <!-- JOGO -->
+  <div class="container game" id="gameScreen">
+    <h1>Bem-vindo ao jogo!</h1>
+    <p>Aqui começa sua história...</p>
+  </div>
+
+  <script>
+    function iniciarJogo() {
+      document.getElementById("startScreen").style.display = "none";
+      document.getElementById("gameScreen").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
